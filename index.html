@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexus Pro Academy | Live Intel</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Rajdhani:wght@300;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1 style="font-family: 'Orbitron'; letter-spacing: 4px; margin:0;">NEXUS PRO ACADEMY</h1>
+    <div class="tabs-nav">
+        <button class="tab-btn active" data-game="apex">APEX LEGENDS</button>
+        <button class="tab-btn" data-game="warzone">WZ: WARZONE</button>
+        <button class="tab-btn" data-game="maps">MAPAS</button>
+    </div>
+</header>
+
+<div class="container">
+    
+    <div id="apex" class="game-content active">
+        <div class="sub-nav">
+            <button class="sub-tab active" data-sub="patch">PATCH NOTES</button>
+            <button class="sub-tab" data-sub="strategies">ESTRATEGIAS</button>
+            <button class="sub-tab" data-sub="weapons">ARMAS</button>
+            <button class="sub-tab" data-sub="legends">LEYENDAS</button>
+            <button class="sub-tab" data-sub="videos">VIDEOS</button>
+        </div>
+
+        <div class="sub-content active" data-sub="patch">
+            <h2 style="font-family:'Orbitron'; text-align:center; color:var(--apex-cyan); margin:40px 0 20px;">HISTORIAL DE PARCHES POR TEMPORADA</h2>
+
+            <div class="patch-notes">
+                <div class="season">
+                    <div class="patch-header">
+                        <span class="badge">SEASON 22</span>
+                        <h2 style="margin:0; font-family: 'Orbitron'; font-size: 1.2rem;">HUNT - CAMBIOS AL META</h2>
+                    </div>
+                    <div class="patch-content">
+                        <div class="patch-column">
+                            <h4>NERFS & BUFFS</h4>
+                            <ul>
+                                <li><strong>Flatline:</strong> Incremento de retroceso horizontal en disparos de larga distancia.</li>
+                                <li><strong>Wraith:</strong> Reducción del tiempo de activación de la fase (Tactical).</li>
+                                <li><strong>Alternator:</strong> Ahora acepta Disrupter Rounds como loot de suelo.</li>
+                                <li><strong>Sentinel:</strong> Daño reducido en cabeza para balancear.</li>
+                            </ul>
+                        </div>
+                        <div class="patch-column">
+                            <h4>AJUSTES DEL MAPA</h4>
+                            <ul>
+                                <li><strong>District:</strong> Se agregaron 4 nuevas tirolesas en el sector central.</li>
+                                <li><strong>Cajas de Loot:</strong> Mayor probabilidad de escudos azules en el primer anillo.</li>
+                                <li><strong>Hot Zones:</strong> Nuevas zonas de alto loot en Kings Canyon.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="season">
+                    <div class="patch-header">
+                        <span class="badge">SEASON 21</span>
+                        <h2 style="margin:0; font-family: 'Orbitron'; font-size: 1.2rem;">LEGACY - NUEVAS LEYENDAS</h2>
+                    </div>
+                    <div class="patch-content">
+                        <div class="patch-column">
+                            <h4>NUEVAS ADICIONES</h4>
+                            <ul>
+                                <li><strong>Nueva Leyenda:</strong> Vantage - Francotiradora con habilidades de movilidad.</li>
+                                <li><strong>Arma Nueva:</strong> Bocek Compound Bow - Arco con flechas especiales.</li>
+                                <li><strong>Modo:</strong> Control - Nuevo modo de juego competitivo.</li>
+                            </ul>
+                        </div>
+                        <div class="patch-column">
+                            <h4>CAMBIOS</h4>
+                            <ul>
+                                <li><strong>Rebalanceo:</strong> Nerf a Rampart y buff a Fuse.</li>
+                                <li><strong>Mapa:</strong> Actualización de Storm Point con nuevas POIs.</li>
+                                <li><strong>Ranked:</strong> Cambios en el sistema de MMR.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="season">
+                    <div class="patch-header">
+                        <span class="badge">SEASON 20</span>
+                        <h2 style="margin:0; font-family: 'Orbitron'; font-size: 1.2rem;">BREAKOUT - ESCAPE FROM TARKOV CROSSOVER</h2>
+                    </div>
+                    <div class="patch-content">
+                        <div class="patch-column">
+                            <h4>COLABORACIÓN</h4>
+                            <ul>
+                                <li><strong>Evento:</strong> Escape from Tarkov crossover con skins y loot especiales.</li>
+                                <li><strong>Nueva Leyenda:</strong> Seer - Habilidades de detección y portales.</li>
+                                <li><strong>Armas:</strong> Nuevos attachments y mods.</li>
+                            </ul>
+                        </div>
+                        <div class="patch-column">
+                            <h4>AJUSTES</h4>
+                            <ul>
+                                <li><strong>Buffs:</strong> Mejoras a Crypto y Wattson.</li>
+                                <li><strong>Nerfs:</strong> Reducción de daño de algunas SMGs.</li>
+                                <li><strong>Balance:</strong> Cambios en el loot pool.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="season">
+                    <div class="patch-header">
+                        <span class="badge">SEASON 19</span>
+                        <h2 style="margin:0; font-family: 'Orbitron'; font-size: 1.2rem;">AFTERMATH - POST-APOCALYPSE</h2>
+                    </div>
+                    <div class="patch-content">
+                        <div class="patch-column">
+                            <h4>NUEVOS ELEMENTOS</h4>
+                            <ul>
+                                <li><strong>Leyenda:</strong> Mad Maggie - Habilidades explosivas.</li>
+                                <li><strong>Mapa:</strong> Nuevas zonas en World's Edge.</li>
+                                <li><strong>Armas:</strong> Rebalanceo general de rifles.</li>
+                            </ul>
+                        </div>
+                        <div class="patch-column">
+                            <h4>CAMBIOS TÉCNICOS</h4>
+                            <ul>
+                                <li><strong>Performance:</strong> Mejoras en el netcode.</li>
+                                <li><strong>UI:</strong> Nuevos indicadores de loot.</li>
+                                <li><strong>Bugs:</strong> Fixes para exploits conocidos.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="season">
+                    <div class="patch-header">
+                        <span class="badge">SEASON 18</span>
+                        <h2 style="margin:0; font-family: 'Orbitron'; font-size: 1.2rem;">RESURRECTION - REVIVAL CHANGES</h2>
+                    </div>
+                    <div class="patch-content">
+                        <div class="patch-column">
+                            <h4>REVIVAL SYSTEM</h4>
+                            <ul>
+                                <li><strong>Cambios:</strong> Respawns limitados, mayor riesgo.</li>
+                                <li><strong>Leyenda:</strong> Newcastle - Escudos y movilidad.</li>
+                                <li><strong>Modo:</strong> Iron Crown - Solo ranked.</li>
+                            </ul>
+                        </div>
+                        <div class="patch-column">
+                            <h4>BALANCE</h4>
+                            <ul>
+                                <li><strong>Buffs:</strong> Mejoras a Horizon y Fuse.</li>
+                                <li><strong>Nerfs:</strong> Reducción de movilidad de algunos personajes.</li>
+                                <li><strong>Meta:</strong> Shift hacia combate a media distancia.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="sub-content" data-sub="strategies">
+            <div class="strategy-grid">
+                <div class="strategy-card" style="border-color: var(--apex-cyan);">
+                    <h3 style="font-family:'Orbitron'; font-size: 1rem;">SOLO STRAT</h3>
+                    <div class="tabs">
+                        <button class="strat-tab active" data-strat="1">Estrategia 1</button>
+                        <button class="strat-tab" data-strat="2">Estrategia 2</button>
+                        <button class="strat-tab" data-strat="3">Estrategia 3</button>
+                    </div>
+                    <div class="strat-content active" data-strat="1">
+                        <p>En modo solo, prioriza la supervivencia sobre el loot agresivo. Usa <strong>Loba</strong> para teletransportarte a cajas de loot lejanas y evita confrontaciones innecesarias. Juega el borde del gas para forzar rotaciones enemigas y aprovecha el terreno alto para controlar zonas. Mantén siempre un ojo en el mapa para predecir el siguiente anillo y rota temprano para asegurar posiciones ventajosas.</p>
+                    </div>
+                    <div class="strat-content" data-strat="2">
+                        <p>Adopta un estilo agresivo con <strong>Wraith</strong>: usa su fase para flanquear y sorprender. Enfócate en kills tempranos para ganar RP y loot. Mantén movilidad constante, evitando posiciones estáticas. En círculos finales, juega paciente, esperando que el enemigo se mueva primero.</p>
+                    </div>
+                    <div class="strat-content" data-strat="3">
+                        <p>Estrategia de control de mapa con <strong>Crypto</strong>: despliega drones para vigilar zonas y predecir movimientos enemigos. Lootea eficientemente en áreas seguras y rota al centro solo cuando sea necesario. Usa el terreno para emboscadas y mantén distancia de seguridad.</p>
+                    </div>
+                </div>
+                <div class="strategy-card" style="border-color: var(--apex-cyan);">
+                    <h3 style="font-family:'Orbitron'; font-size: 1rem;">DUO STRAT</h3>
+                    <div class="tabs">
+                        <button class="strat-tab active" data-strat="1">Estrategia 1</button>
+                        <button class="strat-tab" data-strat="2">Estrategia 2</button>
+                        <button class="strat-tab" data-strat="3">Estrategia 3</button>
+                    </div>
+                    <div class="strat-content active" data-strat="1">
+                        <p>Coordina con tu compañero: uno lleva <strong>Horizon + Fuse</strong> para control de área. Horizon usa gravedad para agrupar enemigos, permitiendo que Fuse lance granadas sin riesgo. Uno cubre mientras el otro lootear. Coordina pings para marcar amenazas y usa habilidades para flanquear. En finales, uno distrae mientras el otro ataca por detrás.</p>
+                    </div>
+                    <div class="strat-content" data-strat="2">
+                        <p>Combo <strong>Bloodhound + Lifeline</strong>: Bloodhound rastrea con su escáner, Lifeline cura y revive. Uno vigila con el perro, el otro lootear. En peleas, Bloodhound marca posiciones enemigas. Mantén comunicación para revivir rápidamente y presionar agresivamente.</p>
+                    </div>
+                    <div class="strat-content" data-strat="3">
+                        <p>Estrategia de movilidad con <strong>Octane + Wattson</strong>: Octane salta para posiciones altas, Wattson protege con fences. Usa jumps para escapar o emboscar. En círculos, Wattson defiende mientras Octane ataca. Prioriza loot de movilidad para mantener el ritmo.</p>
+                    </div>
+                </div>
+                <div class="strategy-card" style="border-color: var(--apex-cyan);">
+                    <h3 style="font-family:'Orbitron'; font-size: 1rem;">BR SQUAD</h3>
+                    <div class="tabs">
+                        <button class="strat-tab active" data-strat="1">Estrategia 1</button>
+                        <button class="strat-tab" data-strat="2">Estrategia 2</button>
+                        <button class="strat-tab" data-strat="3">Estrategia 3</button>
+                    </div>
+                    <div class="strat-content active" data-strat="1">
+                        <p>En squads, rota temprano al centro para asegurar loot premium. Mantén un <strong>Newcastle</strong> para proteger al equipo con su escudo móvil durante resets. Divide roles: uno lootear, uno vigilar, uno curar. Usa el mapa para coordinar emboscadas y evita peleas 3v3 innecesarias. En finales, presiona agresivamente pero con respaldo.</p>
+                    </div>
+                    <div class="strat-content" data-strat="2">
+                        <p>Control de aire con <strong>Valkyrie</strong>: domina el cielo con su jetpack para scouting y ataques aéreos. Usa su ultimate para controlar zonas. El equipo cubre desde tierra. Coordina drops para sorprender squads enemigas.</p>
+                    </div>
+                    <div class="strat-content" data-strat="3">
+                        <p>Defensa con <strong>Gibraltar</strong>: usa su domo para proteger posiciones. El equipo se esconde detrás mientras Gibraltar lanza smokes y bombas. Ideal para finales, forzando al enemigo a entrar en tu territorio.</p>
+                    </div>
+                </div>
+                <div class="strategy-card" style="border-color: var(--apex-cyan);">
+                    <h3 style="font-family:'Orbitron'; font-size: 1rem;">RANKED STRAT</h3>
+                    <div class="tabs">
+                        <button class="strat-tab active" data-strat="1">Estrategia 1</button>
+                        <button class="strat-tab" data-strat="2">Estrategia 2</button>
+                        <button class="strat-tab" data-strat="3">Estrategia 3</button>
+                    </div>
+                    <div class="strat-content active" data-strat="1">
+                        <p>En ranked, enfócate en el meta actual. Usa leyendas como <strong>Ash</strong> para controlar mapas con su portal, o <strong>Valkyrie</strong> para dominar el aire. Practica aim en el firing range y conoce los mapas al detalle. Evita tilt: si pierdes una partida, analiza errores y mejora. Sube ranks jugando consistentemente, no agresivamente.</p>
+                    </div>
+                    <div class="strat-content" data-strat="2">
+                        <p>Meta de control: elige combos como <strong>Mirage + Caustic</strong> para confundir y atrapar. Usa ilusiones para dividir atención enemiga. Enfócate en posicionamiento y comunicación. Practica en custom lobbies para perfeccionar.</p>
+                    </div>
+                    <div class="strat-content" data-strat="3">
+                        <p>Estrategia de carry: juega con leyendas de alto impacto como <strong>Revenant</strong> para kills consistentes. El equipo te apoya con heals y protección. Mantén calma y enfócate en headshots. Ideal para subir ranks rápidamente.</p>
+                    </div>
+                </div>
+                <div class="strategy-card" style="border-color: var(--apex-cyan);">
+                    <h3 style="font-family:'Orbitron'; font-size: 1rem;">ARENAS STRAT</h3>
+                    <div class="tabs">
+                        <button class="strat-tab active" data-strat="1">Estrategia 1</button>
+                        <button class="strat-tab" data-strat="2">Estrategia 2</button>
+                        <button class="strat-tab" data-strat="3">Estrategia 3</button>
+                    </div>
+                    <div class="strat-content active" data-strat="1">
+                        <p>Arenas requiere precisión y control. Elige loadouts con armas de corto alcance como <strong>Alternator</strong> o <strong>R-99</strong>. Usa <strong>Gibraltar</strong> para proteger al equipo con su domo. Juega agresivamente pero con paciencia: espera que el enemigo cometa errores. Practica rotaciones rápidas y comunicación constante para ganar rondas.</p>
+                    </div>
+                    <div class="strat-content" data-strat="2">
+                        <p>Control de zona con <strong>Wattson</strong>: coloca fences para dividir el mapa y proteger posiciones. El equipo se mueve detrás de las barreras. Usa phemtec grenades para forzar movimientos. Ideal para defensas sólidas.</p>
+                    </div>
+                    <div class="strat-content" data-strat="3">
+                        <p>Ataque rápido con <strong>Octane</strong>: usa jumps para posiciones ventajosas y ataques sorpresa. Mantén movilidad para evitar ser flanqueado. Coordina con el equipo para pushes coordinados.</p>
+                    </div>
+                </div>
+                <div class="strategy-card" style="border-color: var(--apex-cyan);">
+                    <h3 style="font-family:'Orbitron'; font-size: 1rem;">LTM STRAT</h3>
+                    <div class="tabs">
+                        <button class="strat-tab active" data-strat="1">Estrategia 1</button>
+                        <button class="strat-tab" data-strat="2">Estrategia 2</button>
+                        <button class="strat-tab" data-strat="3">Estrategia 3</button>
+                    </div>
+                    <div class="strat-content active" data-strat="1">
+                        <p>En modos limitados por tiempo (LTM), adapta tu estrategia al modo específico. Por ejemplo, en Control, captura zonas con <strong>Crypto</strong> para vigilancia. En Gun Run, lootear armas constantemente. Mantén flexibilidad: cambia leyendas según el LTM. Estos modos son ideales para experimentar builds no meta y divertirte.</p>
+                    </div>
+                    <div class="strat-content" data-strat="2">
+                        <p>En Gun Run: enfócate en recoger armas caídas y evitar kills innecesarios. Usa <strong>Loba</strong> para teletransportar armas lejanas. Mantén distancia y rota constantemente para maximizar loot.</p>
+                    </div>
+                    <div class="strat-content" data-strat="3">
+                        <p>En Control: captura y defiende zonas con leyendas de control como <strong>Horizon</strong>. Coordina con el equipo para mantener control. Usa ultimates para defender puntos clave.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="sub-content" data-sub="weapons">
+            <h2 style="font-family:'Orbitron'; text-align:center; color:var(--apex-cyan); margin:40px 0 20px;">ARMAS DE APEX LEGENDS</h2>
+
+            <div class="weapon-section">
+                <h3 style="font-family:'Orbitron'; color:var(--accent-gold);">RIFLES DE ASALTO</h3>
+                <div class="weapon-grid">
+                    <div class="weapon-card" data-weapon="r301">
+                        <h4>R-301 Carbine</h4>
+                        <p><strong>Clase:</strong> Rifle de Asalto</p>
+                        <ul>
+                            <li><strong>Daño por Bala:</strong> 14</li>
+                            <li><strong>Multiplicador de Cabeza:</strong> 1.75x</li>
+                            <li><strong>Cadencia de Fuego:</strong> 810 RPM</li>
+                            <li><strong>Capacidad de Cargador:</strong> 18 balas</li>
+                            <li><strong>Tiempo de Recarga:</strong> 2.4s</li>
+                            <li><strong>Características:</strong> Alta movilidad, buen control de retroceso, ideal para combates a media distancia.</li>
+                        </ul>
+                    </div>
+                    <div class="weapon-card" data-weapon="flatline">
+                        <h4>Flatline</h4>
+                        <p><strong>Clase:</strong> Rifle de Asalto</p>
+                        <ul>
+                            <li><strong>Daño por Bala:</strong> 16</li>
+                            <li><strong>Multiplicador de Cabeza:</strong> 1.5x</li>
+                            <li><strong>Cadencia de Fuego:</strong> 600 RPM</li>
+                            <li><strong>Capacidad de Cargador:</strong> 20 balas</li>
+                            <li><strong>Tiempo de Recarga:</strong> 2.8s</li>
+                            <li><strong>Características:</strong> Alto daño, retroceso predecible, excelente para close-quarters.</li>
+                        </ul>
+                    </div>
+                    <div class="weapon-card" data-weapon="hemlok">
+                        <h4>Hemlok</h4>
+                        <p><strong>Clase:</strong> Rifle de Asalto</p>
+                        <ul>
+                            <li><strong>Daño por Bala:</strong> 18</li>
+                            <li><strong>Multiplicador de Cabeza:</strong> 1.5x</li>
+                            <li><strong>Cadencia de Fuego:</strong> 478 RPM</li>
+                            <li><strong>Capacidad de Cargador:</strong> 18 balas</li>
+                            <li><strong>Tiempo de Recarga:</strong> 2.2s</li>
+                            <li><strong>Características:</strong> Daño alto, modo burst, buen para precisión a distancia.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h3 style="font-family:'Orbitron'; color:var(--accent-gold);">SUBAMETRALLADORAS (SMG)</h3>
+                <div class="weapon-grid">
+                    <div class="weapon-card" data-weapon="r99">
+                        <h4>R-99</h4>
+                        <p><strong>Clase:</strong> SMG</p>
+                        <ul>
+                            <li><strong>Daño por Bala:</strong> 12</li>
+                            <li><strong>Multiplicador de Cabeza:</strong> 1.5x</li>
+                            <li><strong>Cadencia de Fuego:</strong> 1080 RPM</li>
+                            <li><strong>Capacidad de Cargador:</strong> 18 balas</li>
+                            <li><strong>Tiempo de Recarga:</strong> 2.0s</li>
+                            <li><strong>Características:</strong> Cadencia ultra alta, bajo retroceso, perfecta para duelos cercanos.</li>
+                        </ul>
+                    </div>
+                    <div class="weapon-card" data-weapon="alternator">
+                        <h4>Alternator</h4>
+                        <p><strong>Clase:</strong> SMG</p>
+                        <ul>
+                            <li><strong>Daño por Bala:</strong> 13</li>
+                            <li><strong>Multiplicador de Cabeza:</strong> 1.5x</li>
+                            <li><strong>Cadencia de Fuego:</strong> 600 RPM (burst de 3)</li>
+                            <li><strong>Capacidad de Cargador:</strong> 16 balas</li>
+                            <li><strong>Tiempo de Recarga:</strong> 2.1s</li>
+                            <li><strong>Características:</strong> Modo burst, controlable, buen daño en bursts.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h3 style="font-family:'Orbitron'; color:var(--accent-gold);">FRANCOTIRADORES</h3>
+                <div class="weapon-grid">
+                    <div class="weapon-card" data-weapon="longbow">
+                        <h4>Longbow</h4>
+                        <p><strong>Clase:</strong> Francotirador</p>
+                        <ul>
+                            <li><strong>Daño por Bala:</strong> 55 (cabeza 110)</li>
+                            <li><strong>Multiplicador de Cabeza:</strong> 2x</li>
+                            <li><strong>Cadencia de Fuego:</strong> 78 RPM</li>
+                            <li><strong>Capacidad de Cargador:</strong> 6 balas</li>
+                            <li><strong>Tiempo de Recarga:</strong> 3.2s</li>
+                            <li><strong>Características:</strong> Alto daño, alcance extremo, requiere precisión.</li>
+                        </ul>
+                    </div>
+                    <div class="weapon-card" data-weapon="sentinel">
+                        <h4>Sentinel</h4>
+                        <p><strong>Clase:</strong> Francotirador</p>
+                        <ul>
+                            <li><strong>Daño por Bala:</strong> 70 (cabeza 126)</li>
+                            <li><strong>Multiplicador de Cabeza:</strong> 1.8x</li>
+                            <li><strong>Cadencia de Fuego:</strong> 60 RPM</li>
+                            <li><strong>Capacidad de Cargador:</strong> 4 balas</li>
+                            <li><strong>Tiempo de Recarga:</strong> 2.8s</li>
+                            <li><strong>Características:</strong> Daño masivo, penetración de paredes, ideal para camping.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h3 style="font-family:'Orbitron'; color:var(--accent-gold);">ESCOPETAS</h3>
+                <div class="weapon-grid">
+                    <div class="weapon-card" data-weapon="eva8">
+                        <h4>EVA-8 Auto</h4>
+                        <p><strong>Clase:</strong> Escopeta</p>
+                        <ul>
+                            <li><strong>Daño por Bala:</strong> 7 por pellet (8 pellets)</li>
+                            <li><strong>Multiplicador de Cabeza:</strong> 1.25x</li>
+                            <li><strong>Cadencia de Fuego:</strong> 180 RPM</li>
+                            <li><strong>Capacidad de Cargador:</strong> 8 balas</li>
+                            <li><strong>Tiempo de Recarga:</strong> 2.4s</li>
+                            <li><strong>Características:</strong> Automática, alto daño cercano, pellets múltiples.</li>
+                        </ul>
+                    </div>
+                    <div class="weapon-card" data-weapon="mozambique">
+                        <h4>Mozambique</h4>
+                        <p><strong>Clase:</strong> Escopeta</p>
+                        <ul>
+                            <li><strong>Daño por Bala:</strong> 15 por pellet (3 pellets)</li>
+                            <li><strong>Multiplicador de Cabeza:</strong> 1.5x</li>
+                            <li><strong>Cadencia de Fuego:</strong> 180 RPM</li>
+                            <li><strong>Capacidad de Cargador:</strong> 6 balas</li>
+                            <li><strong>Tiempo de Recarga:</strong> 2.0s</li>
+                            <li><strong>Características:</strong> Triple shot, buen daño, precisa a corta distancia.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h3 style="font-family:'Orbitron'; color:var(--accent-gold);">PISTOLAS</h3>
+                <div class="weapon-grid">
+                    <div class="weapon-card" data-weapon="wingman">
+                        <h4>Wingman</h4>
+                        <p><strong>Clase:</strong> Pistola</p>
+                        <ul>
+                            <li><strong>Daño por Bala:</strong> 45</li>
+                            <li><strong>Multiplicador de Cabeza:</strong> 1.5x</li>
+                            <li><strong>Cadencia de Fuego:</strong> 240 RPM</li>
+                            <li><strong>Capacidad de Cargador:</strong> 6 balas</li>
+                            <li><strong>Tiempo de Recarga:</strong> 2.1s</li>
+                            <li><strong>Características:</strong> Alto daño, precisa, buena para finales.</li>
+                        </ul>
+                    </div>
+                    <div class="weapon-card" data-weapon="p2020">
+                        <h4>P2020</h4>
+                        <p><strong>Clase:</strong> Pistola</p>
+                        <ul>
+                            <li><strong>Daño por Bala:</strong> 15</li>
+                            <li><strong>Multiplicador de Cabeza:</strong> 1.5x</li>
+                            <li><strong>Cadencia de Fuego:</strong> 420 RPM</li>
+                            <li><strong>Capacidad de Cargador:</strong> 10 balas</li>
+                            <li><strong>Tiempo de Recarga:</strong> 1.6s</li>
+                            <li><strong>Características:</strong> Cadencia alta, bajo daño, arma de respaldo.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="sub-content" data-sub="legends">
+            <h2 style="font-family:'Orbitron'; text-align:center; color:var(--apex-cyan); margin:40px 0 20px;">LEYENDAS DE APEX LEGENDS</h2>
+
+            <div class="legend-grid">
+                <div class="legend-card" data-legend="bloodhound">
+                    <h4>Bloodhound</h4>
+                    <p><strong>Pasiva:</strong> Rastreador - Escanea para ver huellas enemigas.</p>
+                    <p><strong>Táctica:</strong> Ojo de los Todos - Revela enemigos en un área.</p>
+                    <p><strong>Ultimate:</strong> Bestia Interior - Aumenta velocidad y revela enemigos.</p>
+                    <p><strong>Estrategia:</strong> Ideal para scouting. Usa el perro para rastrear y emboscar. En squads, marca posiciones para el equipo.</p>
+                </div>
+                <div class="legend-card" data-legend="gibraltar">
+                    <h4>Gibraltar</h4>
+                    <p><strong>Pasiva:</strong> Armadura de Asedio - Reduce daño de granadas.</p>
+                    <p><strong>Táctica:</strong> Domo de Protección - Escudo protector.</p>
+                    <p><strong>Ultimate:</strong> Bombardero - Lanza bombas.</p>
+                    <p><strong>Estrategia:</strong> Defensivo. Protege al equipo en finales. Usa smokes para cubrir avances.</p>
+                </div>
+                <div class="legend-card" data-legend="lifeline">
+                    <h4>Lifeline</h4>
+                    <p><strong>Pasiva:</strong> Curandera de Combate - Cura automática.</p>
+                    <p><strong>Táctica:</strong> Dron de Cuidado - Cura a aliados.</p>
+                    <p><strong>Ultimate:</strong> Cuidado y Control - Revive y cura.</p>
+                    <p><strong>Estrategia:</strong> Soporte. Mantén al equipo vivo. Usa el dron para curar desde lejos.</p>
+                </div>
+                <div class="legend-card" data-legend="pathfinder">
+                    <h4>Pathfinder</h4>
+                    <p><strong>Pasiva:</strong> Insider Knowledge - Ve ubicaciones de ziplines.</p>
+                    <p><strong>Táctica:</strong> Grappling Hook - Engancha y salta.</p>
+                    <p><strong>Ultimate:</strong> Zipline Gun - Crea ziplines.</p>
+                    <p><strong>Estrategia:</strong> Movilidad. Usa grapples para posiciones altas. Crea ziplines para rotaciones rápidas.</p>
+                </div>
+                <div class="legend-card" data-legend="wraith">
+                    <h4>Wraith</h4>
+                    <p><strong>Pasiva:</strong> Voices from the Void - Oye sonidos lejanos.</p>
+                    <p><strong>Táctica:</strong> Into the Void - Fase temporal.</p>
+                    <p><strong>Ultimate:</strong> Dimensional Rift - Portal dimensional.</p>
+                    <p><strong>Estrategia:</strong> Flanqueo. Usa fase para escapar o sorprender. El portal es útil para rotaciones.</p>
+                </div>
+                <div class="legend-card" data-legend="bangalore">
+                    <h4>Bangalore</h4>
+                    <p><strong>Pasiva:</strong> Double Time - Corre más rápido al recibir daño.</p>
+                    <p><strong>Táctica:</strong> Smoke Launcher - Lanza smokes.</p>
+                    <p><strong>Ultimate:</strong> Rolling Thunder - Artillería.</p>
+                    <p><strong>Estrategia:</strong> Ofensiva. Usa smokes para cubrir pushes. La ultimate controla áreas grandes.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="sub-content" data-sub="videos">
+            <div class="video-grid" id="apex-videos"></div>
+        </div>
+    </div>
+
+    <div id="warzone" class="game-content">
+        <div class="sub-nav">
+            <button class="sub-tab active" data-sub="strategies-wz">Estrategias</button>
+            <button class="sub-tab" data-sub="weapons-wz">Armas</button>
+            <button class="sub-tab" data-sub="videos-wz">Videos</button>
+        </div>
+
+        <div class="sub-content active" data-sub="strategies-wz">
+            <div class="strategy-card" style="border-color: var(--warzone-red);">
+                <h3 style="font-family:'Orbitron'; font-size: 1rem;">SOLO STRAT</h3>
+                <div class="tabs">
+                    <button class="strat-tab active" data-strat="1">Estrategia 1</button>
+                    <button class="strat-tab" data-strat="2">Estrategia 2</button>
+                    <button class="strat-tab" data-strat="3">Estrategia 3</button>
+                </div>
+                <div class="strat-content active" data-strat="1">
+                    <p>En solo, enfócate en contratos de <strong>Recon</strong> para predecir zonas finales y evitar emboscadas. Usa el Gulag para revivir y ganar momentum. Juega agresivamente en círculos grandes, pero cautelosamente en pequeños. Mantén movilidad con omnimovement y conoce los mejores loot spots en el mapa actual.</p>
+                </div>
+                <div class="strat-content" data-strat="2">
+                    <p>Estrategia de camping: elige posiciones altas con buena vista y espera kills. Usa snipers para daño a distancia. Mantén sigilo y rota solo cuando sea necesario. Ideal para mapas grandes como Verdansk.</p>
+                </div>
+                <div class="strat-content" data-strat="3">
+                    <p>Agresiva con SMG: usa armas como MP5 para close quarters. Presiona zonas de loot activas. Enfócate en kills tempranos para ganar ventajas. Usa vehículos para movilidad rápida.</p>
+                </div>
+            </div>
+            <div class="strategy-card" style="border-color: var(--warzone-red);">
+                <h3 style="font-family:'Orbitron'; font-size: 1rem;">DUO STRAT</h3>
+                <div class="tabs">
+                    <button class="strat-tab active" data-strat="1">Estrategia 1</button>
+                    <button class="strat-tab" data-strat="2">Estrategia 2</button>
+                    <button class="strat-tab" data-strat="3">Estrategia 3</button>
+                </div>
+                <div class="strat-content active" data-strat="1">
+                    <p>Coordina con tu compañero: uno lleva <strong>Riot Shield</strong> para protección, el otro Sniper para daño a distancia. En círculos pequeños, presiona psicológicamente forzando al enemigo a cometer errores. Usa contratos de Bounty para ganar efectivo extra y revive a tu duo si caes en el Gulag.</p>
+                </div>
+                <div class="strat-content" data-strat="2">
+                    <p>Uno con shield, el otro con launcher: usa el launcher para daño explosivo. El shield protege mientras lanzas. Ideal para posiciones defensivas. Coordina para flanquear.</p>
+                </div>
+                <div class="strat-content" data-strat="3">
+                    <p>Movilidad extrema: ambos con armas ligeras y vehículos. Rota constantemente para evitar ser localizado. Usa Gulag para revivir y mantener momentum.</p>
+                </div>
+            </div>
+            <div class="strategy-card" style="border-color: var(--warzone-red);">
+                <h3 style="font-family:'Orbitron'; font-size: 1rem;">WARZONE SQUAD</h3>
+                <div class="tabs">
+                    <button class="strat-tab active" data-strat="1">Estrategia 1</button>
+                    <button class="strat-tab" data-strat="2">Estrategia 2</button>
+                    <button class="strat-tab" data-strat="3">Estrategia 3</button>
+                </div>
+                <div class="strat-content active" data-strat="1">
+                    <p>Divide en <strong>split 2-2</strong>: dos presionan edificios mientras los otros dan cobertura. Usa UAVs y contramedidas estratégicamente. En finales, coordina pushes con granadas y smokes. Mantén comunicación constante para marcar posiciones enemigas y asegurar victorias en squad.</p>
+                </div>
+                <div class="strat-content" data-strat="2">
+                    <p>Control con UAV: uno lleva UAV para scouting, los otros siguen. Marca posiciones enemigas y embosca. Usa smokes para cubrir avances.</p>
+                </div>
+                <div class="strat-content" data-strat="3">
+                    <p>Defensa en edificio: fortifica una posición con barricadas y trampas. Uno vigila con sniper, los otros defienden entradas. Fuerza al enemigo a entrar en tu territorio.</p>
+                </div>
+            </div>
+            <div class="strategy-card" style="border-color: var(--warzone-red);">
+                <h3 style="font-family:'Orbitron'; font-size: 1rem;">PLUNDER STRAT</h3>
+                <div class="tabs">
+                    <button class="strat-tab active" data-strat="1">Estrategia 1</button>
+                    <button class="strat-tab" data-strat="2">Estrategia 2</button>
+                    <button class="strat-tab" data-strat="3">Estrategia 3</button>
+                </div>
+                <div class="strat-content active" data-strat="1">
+                    <p>En Plunder, el objetivo es acumular efectivo. Prioriza contratos de Plunder para multiplicar ganancias. Usa vehículos para rotar rápidamente entre zonas de loot. Evita peleas innecesarias; el meta es sobrevivir y lootear. En finales, deposita efectivo en bancos seguros y defiende posiciones con trampas.</p>
+                </div>
+                <div class="strat-content" data-strat="2">
+                    <p>Contratos agresivos: completa bounties y recon para efectivo rápido. Usa Gulag para revivir y continuar. Mantén un compañero para protección mientras lootear.</p>
+                </div>
+                <div class="strat-content" data-strat="3">
+                    <p>Defensa de bancos: elige un banco y defiéndelo con trampas y posiciones altas. Mata squads que intenten depositar y roba su efectivo.</p>
+                </div>
+            </div>
+            <div class="strategy-card" style="border-color: var(--warzone-red);">
+                <h3 style="font-family:'Orbitron'; font-size: 1rem;">RESURGENCE STRAT</h3>
+                <div class="tabs">
+                    <button class="strat-tab active" data-strat="1">Estrategia 1</button>
+                    <button class="strat-tab" data-strat="2">Estrategia 2</button>
+                    <button class="strat-tab" data-strat="3">Estrategia 3</button>
+                </div>
+                <div class="strat-content active" data-strat="1">
+                    <p>Resurgence revive a compañeros caídos, cambiando la dinámica. Juega agresivamente sabiendo que puedes revivir. Coordina respawns para emboscadas. Mantén un compañero como "sacrificial" para ganar tiempo. Usa el mapa para predecir respawns y controlar puntos clave.</p>
+                </div>
+                <div class="strat-content" data-strat="2">
+                    <p>Respawn agresivo: revive compañeros inmediatamente para mantener fuerza. Usa posiciones para emboscar respawns enemigos.</p>
+                </div>
+                <div class="strat-content" data-strat="3">
+                    <p>Control de zona: captura puntos de respawn y defiéndelos. Fuerza al enemigo a respawnear lejos, dándote ventaja.</p>
+                </div>
+            </div>
+            <div class="strategy-card" style="border-color: var(--warzone-red);">
+                <h3 style="font-family:'Orbitron'; font-size: 1rem;">REBIRTH STRAT</h3>
+                <div class="tabs">
+                    <button class="strat-tab active" data-strat="1">Estrategia 1</button>
+                    <button class="strat-tab" data-strat="2">Estrategia 2</button>
+                    <button class="strat-tab" data-strat="3">Estrategia 3</button>
+                </div>
+                <div class="strat-content active" data-strat="1">
+                    <p>En Rebirth Island, el mapa pequeño requiere velocidad. Usa omnimovement para movilidad extrema. Enfócate en contratos rápidos y loot premium. Juega el centro agresivamente, pero rota cuando el gas se cierra. La clave es la adaptación rápida y el aim preciso en espacios reducidos.</p>
+                </div>
+                <div class="strat-content" data-strat="2">
+                    <p>Movilidad con slide: usa slides para cubrir distancias rápido. Mantén armas ligeras para duelos rápidos. Evita posiciones estáticas.</p>
+                </div>
+                <div class="strat-content" data-strat="3">
+                    <p>Camping en alturas: elige posiciones elevadas para controlar el mapa. Usa snipers para kills a distancia. Rota solo cuando sea forzoso.</p>
+                </div>
+            </div>
+        </div>
+        <div class="video-grid" id="warzone-videos"></div>
+    </div>
+
+    <div id="maps" class="game-content">
+        <div class="sub-nav">
+            <button class="sub-tab active" data-sub="apex-maps">Apex Maps</button>
+            <button class="sub-tab" data-sub="wz-maps">Warzone Maps</button>
+        </div>
+
+        <div class="sub-content active" data-sub="apex-maps">
+            <h2 style="font-family:'Orbitron'; text-align:center; color:var(--apex-cyan); margin:40px 0 20px;">MAPAS DE APEX LEGENDS</h2>
+
+            <div class="map-grid">
+                <div class="map-card">
+                    <div class="map-image" style="background-image: url('https://static.wikia.nocookie.net/apexlegends_gamepedia_en/images/0/0a/Kings_Canyon.png');">
+                        <h4>Kings Canyon</h4>
+                    </div>
+                    <div class="map-points">
+                        <h5>Puntos Estratégicos:</h5>
+                        <ul>
+                            <li><strong>Containment:</strong> Zona de loot alta, ideal para inicio.</li>
+                            <li><strong>Broken Relay:</strong> Posición elevada para sniping.</li>
+                            <li><strong>Airbase:</strong> Vehículos y loot premium.</li>
+                            <li><strong>Market:</strong> Centro del mapa, alta actividad.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="map-card">
+                    <div class="map-image" style="background-image: url('https://static.wikia.nocookie.net/apexlegends_gamepedia_en/images/4/4a/World%27s_Edge.png');">
+                        <h4>World's Edge</h4>
+                    </div>
+                    <div class="map-points">
+                        <h5>Puntos Estratégicos:</h5>
+                        <ul>
+                            <li><strong>Trials:</strong> Loot boxes y posiciones defensivas.</li>
+                            <li><strong>Thermal Station:</strong> Energía y loot.</li>
+                            <li><strong>Storm Point:</strong> Zona de lava, movilidad.</li>
+                            <li><strong>Launch Site:</strong> Vehículos y vistas amplias.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="map-card">
+                    <div class="map-image" style="background-image: url('https://static.wikia.nocookie.net/apexlegends_gamepedia_en/images/6/6a/Olympus.png');">
+                        <h4>Olympus</h4>
+                    </div>
+                    <div class="map-points">
+                        <h5>Puntos Estratégicos:</h5>
+                        <ul>
+                            <li><strong>Docks:</strong> Vehículos y loot inicial.</li>
+                            <li><strong>Garden:</strong> Zona central, alta rotación.</li>
+                            <li><strong>Elysium:</strong> Posiciones altas para control.</li>
+                            <li><strong>Phase Runner:</strong> Tren para movilidad rápida.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="map-card">
+                    <div class="map-image" style="background-image: url('https://static.wikia.nocookie.net/apexlegends_gamepedia_en/images/8/8a/Storm_Point.png');">
+                        <h4>Storm Point</h4>
+                    </div>
+                    <div class="map-points">
+                        <h5>Puntos Estratégicos:</h5>
+                        <ul>
+                            <li><strong>Command Center:</strong> Loot y posiciones defensivas.</li>
+                            <li><strong>Barometer:</strong> Zona de loot alta.</li>
+                            <li><strong>Cascade Falls:</strong> Movilidad con agua.</li>
+                            <li><strong>North Pad:</strong> Vehículos y vistas.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="sub-content" data-sub="wz-maps">
+            <h2 style="font-family:'Orbitron'; text-align:center; color:var(--warzone-red); margin:40px 0 20px;">MAPAS DE WARZONE</h2>
+
+            <div class="map-grid">
+                <div class="map-card">
+                    <div class="map-image" style="background-image: url('https://static.wikia.nocookie.net/callofduty/images/4/4a/Verdansk_map.jpg');">
+                        <h4>Verdansk</h4>
+                    </div>
+                    <div class="map-points">
+                        <h5>Puntos Estratégicos:</h5>
+                        <ul>
+                            <li><strong>Airport:</strong> Loot inicial, vehículos.</li>
+                            <li><strong>Superstore:</strong> Centro, alta actividad.</li>
+                            <li><strong>Military Base:</strong> Armas y loot premium.</li>
+                            <li><strong>Train Station:</strong> Rotación rápida.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="map-card">
+                    <div class="map-image" style="background-image: url('https://static.wikia.nocookie.net/callofduty/images/9/9a/Rebirth_Island_map.jpg');">
+                        <h4>Rebirth Island</h4>
+                    </div>
+                    <div class="map-points">
+                        <h5>Puntos Estratégicos:</h5>
+                        <ul>
+                            <li><strong>Bioweapon Lab:</strong> Loot alto, posiciones.</li>
+                            <li><strong>Living Quarters:</strong> Centro, duelos.</li>
+                            <li><strong>Decon Zone:</strong> Rotación forzada.</li>
+                            <li><strong>Prison Block:</strong> Camping spots.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="map-card">
+                    <div class="map-image" style="background-image: url('https://static.wikia.nocookie.net/callofduty/images/3/3c/Al_Mazrah_map.jpg');">
+                        <h4>Al Mazrah</h4>
+                    </div>
+                    <div class="map-points">
+                        <h5>Puntos Estratégicos:</h5>
+                        <ul>
+                            <li><strong>Airport:</strong> Loot inicial masivo.</li>
+                            <li><strong>Port:</strong> Vehículos y vistas.</li>
+                            <li><strong>Stronghold:</strong> Loot premium.</li>
+                            <li><strong>Quarry:</strong> Zona abierta para sniping.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="map-card">
+                    <div class="map-image" style="background-image: url('https://static.wikia.nocookie.net/callofduty/images/8/8a/Ashika_Island_map.jpg');">
+                        <h4>Ashika Island</h4>
+                    </div>
+                    <div class="map-points">
+                        <h5>Puntos Estratégicos:</h5>
+                        <ul>
+                            <li><strong>Beachhead:</strong> Inicio, loot básico.</li>
+                            <li><strong>Castle:</strong> Posiciones defensivas.</li>
+                            <li><strong>Power Plant:</strong> Energía y loot.</li>
+                            <li><strong>Resort:</strong> Centro, alta rotación.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<!-- Chatbot AI -->
+<div id="chatbot-container">
+    <button id="chatbot-toggle" class="chatbot-btn">🤖 AI Assistant</button>
+    <div id="chatbot-window" class="chatbot-window">
+        <div class="chatbot-header">
+            <h4>Nexus AI Intel</h4>
+            <button id="chatbot-close">×</button>
+        </div>
+        <div id="chatbot-messages" class="chatbot-messages">
+            <div class="message bot">¡Hola! Soy el asistente AI de Nexus Pro Academy. ¿En qué puedo ayudarte con Apex Legends o Warzone?</div>
+        </div>
+        <div class="chatbot-input">
+            <input type="text" id="chatbot-input" placeholder="Escribe tu pregunta..." />
+            <button id="chatbot-send">Enviar</button>
+        </div>
+    </div>
+</div>
+
+<script src="script.js.js"></script>
+</body>
+</html>
